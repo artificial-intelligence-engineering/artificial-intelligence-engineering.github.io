@@ -261,6 +261,24 @@ toc_label: "Table of Contents"
       <td>Mechanistic interpretability, circuits in neural networks, and feature visualization.</td>
       <td><a href="https://colah.github.io/">Blog</a> · <a href="https://transformer-circuits.pub/">Transformer Circuits</a></td>
     </tr>
+    <tr>
+      <th scope="row">Maxime Labonne</th>
+      <td>Liquid AI (Head of Post-Training)</td>
+      <td>LLM post-training and fine-tuning (LoRA, RLHF/DPO, quantization); author of the GitHub <em>LLM Course</em>.</td>
+      <td><a href="https://mlabonne.github.io/blog/">Blog</a> · <a href="https://github.com/mlabonne">GitHub</a> · <a href="https://x.com/maximelabonne">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Thibault &ldquo;Tibo&rdquo; Sottiaux</th>
+      <td>OpenAI (ex-Google, ex-Oxide)</td>
+      <td>Engineering Director and technical lead of OpenAI Codex, coding agents, and developer agent infrastructure.</td>
+      <td><a href="https://x.com/thsottiaux">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Boris Cherny</th>
+      <td>Anthropic (ex-Meta / Instagram)</td>
+      <td>Creator of Claude Code, agentic coding workflows, and agent harness design; author of <em>Programming TypeScript</em>.</td>
+      <td><a href="https://borischerny.com/">Website</a> · <a href="https://github.com/bcherny">GitHub</a> · <a href="https://x.com/bcherny">X</a></td>
+    </tr>
   </tbody>
 </table>
 
