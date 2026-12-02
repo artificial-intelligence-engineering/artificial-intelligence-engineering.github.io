@@ -279,6 +279,114 @@ toc_label: "Table of Contents"
       <td>Creator of Claude Code, agentic coding workflows, and agent harness design; author of <em>Programming TypeScript</em>.</td>
       <td><a href="https://borischerny.com/">Website</a> · <a href="https://github.com/bcherny">GitHub</a> · <a href="https://x.com/bcherny">X</a></td>
     </tr>
+    <tr>
+      <th scope="row">Peter Steinberger</th>
+      <td>OpenAI / OpenClaw (ex-PSPDFKit)</td>
+      <td>Creator of OpenClaw (local-first AI assistant), macOS/iOS tooling, and agentic developer workflows.</td>
+      <td><a href="https://steipete.me/">Website</a> · <a href="https://github.com/steipete">GitHub</a> · <a href="https://x.com/steipete">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Greg Isenberg</th>
+      <td>Late Checkout (CEO)</td>
+      <td>AI startup ideation, internet communities, micro-SaaS playbooks, and productized AI businesses.</td>
+      <td><a href="https://x.com/gregisenberg">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Riley Brown</th>
+      <td>AI Educator &amp; Builder</td>
+      <td>Vibe coding workflows, rapid AI app prototyping, and practical tutorials for non-traditional builders.</td>
+      <td><a href="https://x.com/rileybrown">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Corbin Brown</th>
+      <td>AI Developer &amp; Educator</td>
+      <td>Cursor IDE workflows, AI-assisted full-stack development, and coding agent productivity.</td>
+      <td><a href="https://x.com/corbin_braun">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Jack Friks</th>
+      <td>Indie App Builder</td>
+      <td>Solo mobile and web app development, shipping AI-powered consumer apps from scratch.</td>
+      <td><a href="https://x.com/jackfriks">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Pieter Levels</th>
+      <td>Independent (Indie Maker)</td>
+      <td>Solo bootstrapping, profitable AI web apps (PhotoAI, InteriorAI), and lean one-person startups.</td>
+      <td><a href="https://levels.io/">Blog</a> · <a href="https://x.com/levelsio">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Marc Lou</th>
+      <td>Independent (ShipFast)</td>
+      <td>Solo SaaS building, rapid shipping playbooks, and indie maker AI product launches.</td>
+      <td><a href="https://marclou.com/">Website</a> · <a href="https://x.com/marclou">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">EXM (@EXM7777)</th>
+      <td>Machina EXM</td>
+      <td>AI operations, automation architectures, agentic workflows, and practical AI systems breakdowns.</td>
+      <td><a href="https://x.com/EXM7777">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">EP (@eptwts)</th>
+      <td>Independent Creator</td>
+      <td>AI monetization systems, growth frameworks, and productized AI content workflows.</td>
+      <td><a href="https://eptwts.com/">Website</a> · <a href="https://x.com/eptwts">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">AI Explorer (@ai_explorer25)</th>
+      <td>AI Tooling &amp; Automation Creator</td>
+      <td>Curated AI tools, ComfyUI extensions, and practical workflow automations.</td>
+      <td><a href="https://x.com/ai_explorer25">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Mark Ajzenstadt</th>
+      <td>Limestone (Founder)</td>
+      <td>Enterprise AI adoption, embedded AI engineering for portfolio companies, and test-driven AI codebases.</td>
+      <td><a href="https://x.com/mardehaym">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Vasuman Moza</th>
+      <td>Varick Agents (Co-founder)</td>
+      <td>Forward-deployed AI agents, complex enterprise workflow automation, and production agentic systems.</td>
+      <td><a href="https://x.com/vasuman">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Amir Mushich</th>
+      <td>Creative Director &amp; AI Strategist</td>
+      <td>AI-generated advertising, creative pipelines, visual brand systems, and experimental web tools.</td>
+      <td><a href="https://amirmushich.com/">Website</a> · <a href="https://x.com/AmirMushich">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">0xROAS</th>
+      <td>AI Marketing Mafia</td>
+      <td>AI-generated UGC ads, performance marketing, and e-commerce creative scaling.</td>
+      <td><a href="https://x.com/0xROAS">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Kloss (@kloss_xyz)</th>
+      <td>AI Systems &amp; Creative Builder</td>
+      <td>System architecture, LLM-driven motion graphics, code animations, and frontend experiments.</td>
+      <td><a href="https://x.com/kloss_xyz">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Ethan Mollick</th>
+      <td>Wharton School (Professor)</td>
+      <td>Empirical AI research in work and education; author of <em>Co-Intelligence</em> and <em>One Useful Thing</em>.</td>
+      <td><a href="https://www.oneusefulthing.org/">Substack</a> · <a href="https://x.com/emollick">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Hesamation</th>
+      <td>ML / LLM Researcher &amp; Developer</td>
+      <td>Technical breakdowns of open-source LLMs, benchmarks, fine-tuning, and applied ML research.</td>
+      <td><a href="https://x.com/Hesamation">X</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Claude Skills 101</th>
+      <td>AI Workflow Educator</td>
+      <td>Practical Claude guides, Skills architecture, code execution, and agentic Cowork workflows.</td>
+      <td><a href="https://x.com/claudeskills101">X</a></td>
+    </tr>
   </tbody>
 </table>
 
