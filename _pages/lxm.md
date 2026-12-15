@@ -588,6 +588,51 @@ layout: splash
     <tr>
       <th scope="row"></th>
         <td>
+            GPT-6.2 Astra
+        </td>
+        <td>
+            November, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Released on November 17, 2026 as a major GPT-6.2 upgrade for deep reasoning, mathematics, and software engineering.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            GPT-6.2 Sol
+        </td>
+        <td>
+            November, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Released on November 17, 2026 as the fast, balanced GPT-6.2 tier for everyday coding and agentic workflows.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            GPT-6.3 Astra
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Frontier GPT-6.3 flagship released on December 11, 2026 with enhanced long-horizon reasoning and multi-step tool use.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
             GPT-4 Turbo
         </td>
         <td>
@@ -1279,6 +1324,21 @@ layout: splash
     <tr>
       <th scope="row"></th>
         <td>
+            Gemini 4 Neon
+        </td>
+        <td>
+            November, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            High-speed balanced Gemini 4 tier released in late November 2026 with a 1M context window and near-Carbon agentic reasoning.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
             Gemini Robotics
         </td>
         <td>
@@ -1620,6 +1680,36 @@ layout: splash
         </td>
         <td>
             Frontier proprietary model in Meta's Muse family launched in October 2026 for personal and professional agent tasks.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Muse Ember 1.0
+        </td>
+        <td>
+            November, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Compact agentic subtask model in Meta's Muse family launched on November 9, 2026.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Muse Ember 1.1
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Multimodal compact Muse Ember update released on December 8, 2026 with a 1M context window.
         </td>
     </tr>
     <tr>
@@ -3813,6 +3903,36 @@ layout: splash
         </td>
     </tr>
     <tr>
+      <th scope="row"></th>
+        <td>
+            Qwen4-Max
+        </td>
+        <td>
+            November, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Flagship 2.4T-parameter MoE (~71B active) model released on November 16, 2026 with a 1M context window.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Qwen4-35B-A3B
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Open-weights 35B MoE (3B active) Qwen4 model released under Apache 2.0 on December 4, 2026.
+        </td>
+    </tr>
+    <tr>
       <th scope="row" id="ecosystem-deepseek"><span class="ecosystem-label"><img class="ecosystem-logo" src="https://www.google.com/s2/favicons?domain=deepseek.com&sz=64" alt="DeepSeek logo" loading="lazy">DeepSeek</span></th>
         <td>
             DeepSeek Coder
@@ -4124,7 +4244,7 @@ layout: splash
             Active
         </td>
         <td>
-            Released on September 10, 2026 under MIT license, introducing a causal encoder-decoder architecture with reduced memory usage.
+            Released on September 10, 2026 under MIT license with a causal encoder-decoder architecture, and updated on December 14, 2026 via DeepSeek-V4.1-Flash-1214.
         </td>
     </tr>
     <tr>
