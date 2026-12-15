@@ -88,7 +88,7 @@ layout: splash
       </td>
       <td>
         <strong>Latest &amp; Most Powerful:</strong><br>
-        <strong>GPT-6.1 Sol</strong> (Sep 2026, Active) &amp; <strong>GPT-6 Astra</strong> (Sep 2026, Active) — Flagship frontier reasoning tiers.<br>
+        <strong>GPT-6.3 Astra</strong> (Dec 2026, Active) &amp; <strong>GPT-6.2 Astra</strong> (Nov 2026, Active) — Flagship frontier reasoning and multimodal tiers.<br>
         <strong>GPT-6 Cyber</strong> (Nov 2026, Announced) — Specialized cybersecurity and vulnerability discovery model.
       </td>
       <td>
@@ -103,14 +103,14 @@ layout: splash
         <strong>Claude Sonnet 5.5</strong> (Sep 2026, Active) — Balanced production tier.
       </td>
       <td>
-        <strong>Latest Fast / Interactive:</strong><br>
-        <strong>GPT-6.1 Terra</strong> (Oct 2026, Active) — Fast, economical tier for visual reasoning and computer-use.<br>
-        <strong>GPT-6 Instant</strong> (Oct 2026, Active) — Interactive UI tier in ChatGPT.
+        <strong>Latest Fast / Balanced:</strong><br>
+        <strong>GPT-6.2 Sol</strong> (Nov 2026, Active) — Balanced everyday professional, coding, and agentic workhorse.<br>
+        <strong>GPT-6.1 Terra</strong> (Oct 2026, Active) — Fast, economical tier for visual reasoning and computer-use.
       </td>
       <td>
         <strong>Latest Fast / Balanced:</strong><br>
-        <strong>Gemini 4 Hydrogen</strong> (Nov 2026, Active) — Latest high-efficiency workhorse (1M context, configurable thinking levels).<br>
-        <strong>Gemini 4 Argon</strong> (Oct 2026, Active) — Balanced frontier engineering tier.
+        <strong>Gemini 4 Neon</strong> (Nov 2026, Active) — Balanced near-Carbon reasoning at higher speed for autonomous agents (1M context).<br>
+        <strong>Gemini 4 Hydrogen</strong> (Nov 2026, Active) — High-efficiency, low-latency workhorse (1M context, configurable thinking levels).
       </td>
     </tr>
   </tbody>
