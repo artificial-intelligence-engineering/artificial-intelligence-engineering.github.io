@@ -83,8 +83,8 @@ layout: splash
     <tr>
       <td>
         <strong>Latest &amp; Most Powerful:</strong><br>
-        <strong>Claude Fable 5.2</strong> (Nov 2026, Active) — Flagship public model for complex coding, science, and long-horizon agentic tasks.<br>
-        <strong>Claude Opus 5.5</strong> (Sep 2026, Active) — Top Opus-tier model in the 5.5 series.
+        <strong>Claude Opus 5.6</strong> (Dec 2026, Active) — Flagship frontier model for deep knowledge work, complex coding, and visual/spatial reasoning.<br>
+        <strong>Claude Fable 5.2</strong> (Nov 2026, Active) — Flagship public model for complex coding, science, and long-horizon agentic tasks.
       </td>
       <td>
         <strong>Latest &amp; Most Powerful:</strong><br>
@@ -99,8 +99,8 @@ layout: splash
     <tr>
       <td>
         <strong>Latest Fast / Balanced:</strong><br>
-        <strong>Claude Haiku 5.5</strong> (Oct 2026, Active) — High-speed, cost-efficient tier with adjustable reasoning effort.<br>
-        <strong>Claude Sonnet 5.5</strong> (Sep 2026, Active) — Balanced production tier.
+        <strong>Claude Sonnet 5.6</strong> (Dec 2026, Active) — Balanced production tier for everyday coding, drafting, and bug fixes.<br>
+        <strong>Claude Haiku 5.5</strong> (Oct 2026, Active) — High-speed, cost-efficient tier with adjustable reasoning effort.
       </td>
       <td>
         <strong>Latest Fast / Balanced:</strong><br>
@@ -110,7 +110,7 @@ layout: splash
       <td>
         <strong>Latest Fast / Balanced:</strong><br>
         <strong>Gemini 4 Neon</strong> (Nov 2026, Active) — Balanced near-Carbon reasoning at higher speed for autonomous agents (1M context).<br>
-        <strong>Gemini 4 Hydrogen</strong> (Nov 2026, Active) — High-efficiency, low-latency workhorse (1M context, configurable thinking levels).
+        <strong>Gemini 4 Helium</strong> (Dec 2026, Active) — High-speed, cost-efficient tier adapted from Hydrogen for high-volume and parallel subagent workloads (1M context).
       </td>
     </tr>
   </tbody>
@@ -1285,10 +1285,10 @@ layout: splash
             October, 2026
         </td>
         <td>
-            Active
+            Discontinued
         </td>
         <td>
-            General availability released on October 13, 2026 (previewed September 30) with a 1M context window for frontier reasoning and software engineering.
+            General availability released on October 13, 2026 (previewed September 30) and deprecated on December 15, 2026, with existing API projects routed to Gemini 4 Carbon.
         </td>
     </tr>
     <tr>
@@ -1334,6 +1334,21 @@ layout: splash
         </td>
         <td>
             High-speed balanced Gemini 4 tier released in late November 2026 with a 1M context window and near-Carbon agentic reasoning.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Gemini 4 Helium
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            High-speed, cost-efficient model released on December 18, 2026 (1M context) adapted from Hydrogen for high-volume and parallel subagent workloads.
         </td>
     </tr>
     <tr>
@@ -1710,6 +1725,21 @@ layout: splash
         </td>
         <td>
             Multimodal compact Muse Ember update released on December 8, 2026 with a 1M context window.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Muse Glimmer 1.5
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Open-weights 30B dense multimodal model released on December 18, 2026 with a 1M context window for local execution.
         </td>
     </tr>
     <tr>
@@ -2448,6 +2478,36 @@ layout: splash
         </td>
     </tr>
     <tr>
+      <th scope="row"></th>
+        <td>
+            Claude Opus 5.6
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Frontier model released on December 21, 2026 with enhanced coding, visual/spatial reasoning, and 3D artifact generation.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Claude Sonnet 5.6
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Balanced production model released on December 21, 2026 for high-volume coding, reviews, and everyday professional tasks.
+        </td>
+    </tr>
+    <tr>
       <th scope="row" id="ecosystem-mistral"><span class="ecosystem-label"><img class="ecosystem-logo" src="https://cdn.simpleicons.org/mistralai" alt="Mistral AI logo" loading="lazy">Mistral AI</span></th>
         <td>
             Mistral 7B
@@ -3060,6 +3120,36 @@ layout: splash
         </td>
         <td>
             Flagship 1.05T-parameter sparse MoE multimodal model (49B-52B active, 1M context) with open weights released on October 29, 2026 (previewed October 6).
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Mistral 5 Nano
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Preview
+        </td>
+        <td>
+            Open-weight 95.2B MoE (6.7B active, 1M context) model released in public preview on December 17, 2026 in partnership with NVIDIA.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Mistral 5 Flash
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Preview
+        </td>
+        <td>
+            Open-weight 422.1B MoE (24.1B active) model released in public preview on December 17, 2026 for agentic, multimodal, and coding workloads.
         </td>
     </tr>
     <tr>
@@ -4445,6 +4535,21 @@ layout: splash
         </td>
     </tr>
     <tr>
+      <th scope="row"></th>
+        <td>
+            MiniMax M4
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Open-weight 2.74T MoE (66B active, 1M context) natively multimodal flagship released on December 3, 2026.
+        </td>
+    </tr>
+    <tr>
       <th scope="row" id="ecosystem-moonshot"><span class="ecosystem-label"><img class="ecosystem-logo" src="https://www.google.com/s2/favicons?domain=moonshot.ai&sz=64" alt="Moonshot AI logo" loading="lazy">Moonshot AI</span></th>
         <td>
             Kimi K1.5
@@ -4577,6 +4682,21 @@ layout: splash
         </td>
         <td>
             Updated Kimi K3 frontier tier rolled out in October 2026 for long-context agentic reasoning.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            Kimi K3.2 Flash
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            High-throughput, low-latency multimodal Flash-tier model released on December 22, 2026 with a 1M context window.
         </td>
     </tr>
     <tr>
@@ -4787,6 +4907,21 @@ layout: splash
         </td>
         <td>
             Proprietary high-speed variant of GLM 5.3-Flash released on September 2, 2026.
+        </td>
+    </tr>
+    <tr>
+      <th scope="row"></th>
+        <td>
+            GLM-5.4
+        </td>
+        <td>
+            December, 2026
+        </td>
+        <td>
+            Active
+        </td>
+        <td>
+            Open-weights looped transformer flagship (equivalent to ~754B parameters, 1M context) with native vision released on December 23, 2026.
         </td>
     </tr>
     <tr>
